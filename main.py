@@ -1,0 +1,5 @@
+print("STUDENT MANAGEMENT SYSTEM")
+print("1.Add student")
+print("2.View student")
+print("3.Search student")
+print("4.Exit")
